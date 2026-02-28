@@ -64,3 +64,4 @@ Share this with anyone to use your app!
 - Read: [STREAMLIT_DEPLOYMENT.md](STREAMLIT_DEPLOYMENT.md)
 - Check: [README.md](README.md)
 - Support: https://docs.streamlit.io/
+# Fixed requirements.txt - ready to deploy
