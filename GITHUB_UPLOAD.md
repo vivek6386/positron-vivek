@@ -51,9 +51,9 @@ git push -u origin main
 4. Click: **Deploy**
 5. Wait 1-2 minutes ⏳
 6. App opens → Go to **Settings** → **Secrets**
-7. Add: 
+7. Add your Groq API key from https://console.groq.com/keys:
    ```
-   GROQ_API_KEY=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
+   GROQ_API_KEY=your-actual-api-key-here
    ```
 8. Reboot app → **LIVE!** 🎉
 
