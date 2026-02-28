@@ -8,13 +8,18 @@ import io
 import threading
 from dotenv import load_dotenv
 
-# Load environment variables
+# Load environment variables (for local development)
 load_dotenv()
 
 # Configure Groq API - UNLIMITED FREE TIER! 🚀
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+# Try st.secrets first (Streamlit Cloud), fallback to .env (local)
+try:
+    GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
+except (KeyError, FileNotFoundError):
+    GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+
 if not GROQ_API_KEY:
-    st.error("❌ GROQ_API_KEY not found. Please set it in .env file")
+    st.error("❌ GROQ_API_KEY not found. Please set it in .env file or Streamlit secrets")
     st.stop()
 
 client = Groq(api_key=GROQ_API_KEY)
